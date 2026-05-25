@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Mochila Arcana
+## Notes: Bolsa inteligente con filtros por rareza, materiales, comida, piedras, misiones y busqueda.
+## Author: Elmer Orihuela
+## Version: 1.0000
+## SavedVariables: BolsaOrdenadaESDB
+
+Bindings.xml
+BolsaOrdenadaES.lua

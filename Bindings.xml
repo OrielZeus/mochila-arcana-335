@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="MOCHILA_ARCANA_TOGGLE" header="ADDONS">
+    MochilaArcana_Toggle()
+  </Binding>
+</Bindings>
